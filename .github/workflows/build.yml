@@ -5,10 +5,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Setup NDK
+        uses: nttld/setup-ndk@v1
+        with:
+          ndk-version: r27
       - name: Build Mod
-        uses: LiteLDev/preloader-android-action@v1
+        run: |
+          cmake -B build -DCMAKE_TOOLCHAIN_FILE=$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-28 -DCMAKE_BUILD_TYPE=Release
+          cmake --build build
+      - name: Package levipack
+        run: |
+          mkdir -p package/DragClickMod
+          cp build/libDragClickMod.so package/DragClickMod/
+          cp manifest.json package/DragClickMod/
+          cp -r config package/DragClickMod/
+          cd package && zip -r ../DragClickMod.levipack DragClickMod
       - name: Upload
         uses: actions/upload-artifact@v4
         with:
           name: DragClickMod
-          path: "**.levipack"
+          path: "*.levipack"
