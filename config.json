@@ -1,0 +1,24 @@
+{
+  "attack": {
+    "x": 0.78,
+    "y": 0.70,
+    "width": 180,
+    "height": 180,
+    "mode": "swipe",
+    "cps": 12,
+    "color": "#FF0000",
+    "opacity": 0.6,
+    "showText": true
+  },
+  "place": {
+    "x": 0.90,
+    "y": 0.70,
+    "width": 180,
+    "height": 180,
+    "mode": "swipe",
+    "cps": 12,
+    "color": "#00FF00",
+    "opacity": 0.6,
+    "showText": true
+  }
+}

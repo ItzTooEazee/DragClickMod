@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "properties": {
+    "attack": {
+      "type": "object",
+      "properties": {
+        "width": { "type": "number", "minimum": 80, "maximum": 400 },
+        "height": { "type": "number", "minimum": 80, "maximum": 400 },
+        "cps": { "type": "number", "minimum": 5, "maximum": 20 },
+        "mode": { "type": "string", "enum": ["normal", "swipe"] },
+        "opacity": { "type": "number", "minimum": 0.1, "maximum": 1.0 }
+      }
+    },
+    "place": {
+      "type": "object",
+      "properties": {
+        "width": { "type": "number", "minimum": 80, "maximum": 400 },
+        "height": { "type": "number", "minimum": 80, "maximum": 400 },
+        "cps": { "type": "number", "minimum": 5, "maximum": 20 },
+        "mode": { "type": "string", "enum": ["normal", "swipe"] },
+        "opacity": { "type": "number", "minimum": 0.1, "maximum": 1.0 }
+      }
+    }
+  }
+}
