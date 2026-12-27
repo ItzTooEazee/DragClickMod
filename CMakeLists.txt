@@ -17,8 +17,7 @@ FetchContent_MakeAvailable(preloader)
 
 add_library(DragClickMod SHARED
   src/main.cpp
-  src/DragClick.cpp
-  src/Config.cpp
+  src/DragClickMod.cpp
 )
 
 target_include_directories(DragClickMod PRIVATE
