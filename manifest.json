@@ -1,24 +1,8 @@
 {
-"format_version":2,
-"header":{
-	"name":"Better and custom knockback (KB)",
-	"description":"Makes the KB better and customizable. Type /kb to customize!\n — QuantumBE",
-	"uuid":"7aef7f23-186a-4a10-a8bd-8c3b4d4daa83",
-	"version":[2,0,0],
-	"min_engine_version":[1,21,120]
-},
-"modules":[{
-	"type":"script",
-	"language":"javascript",
-	"uuid":"ed089884-efb9-4b54-8a06-af5f7544479e",
-	"entry":"scripts/m.js",
-	"version":[2,0,0]
-}],
-"dependencies":[{
-	"module_name":"@minecraft/server",
-	"version":"2.3.0"
-},{
-	"module_name":"@minecraft/server-ui",
-	"version":"2.0.0"
-}]
+  "name": "DragClickMod",
+  "description": "Drag click mod for LeviLauncher Android",
+  "version": [1, 0, 0],
+  "entry": "libDragClickMod.so",
+  "type": "preload-native",
+  "authors": ["Pappi"]
 }
